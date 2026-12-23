@@ -1,5 +1,7 @@
 # 🚀 MONAD NFT SNIPER BOT v2.0 - MODO ADAPTATIVO
 
+> **Proyecto histórico.** Hay avisos de seguridad pendientes en la cadena de dependencias de Web3. Revisá `npm audit` y probá los cambios en un entorno aislado antes de retomarlo. No uses claves ni fondos reales, ni envíes fondos a direcciones de ejemplo.
+
 Bot profesional de minteo multi-wallet para Monad Mainnet con **detección automática adaptativa** de patrones de mint.
 
 ## ✨ Características Principales
